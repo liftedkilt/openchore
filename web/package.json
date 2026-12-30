@@ -13,19 +13,19 @@
     "tokens": "node scripts/gen-tokens.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
-    "@fontsource-variable/figtree": "^5.3.1",
-    "@fontsource-variable/fraunces": "^5.3.2",
-    "@fontsource-variable/instrument-sans": "^5.3.1",
-    "@fontsource-variable/onest": "^5.3.2",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource-variable/fraunces": "^6.0.1",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource-variable/onest": "^6.0.1",
     "clsx": "^2.1.1",
-    "i18next": "^27.2.16",
+    "i18next": "^27.2.17",
     "i18next-browser-languagedetector": "^8.3.2",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "qrcode.react": "^4.2.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-i18next": "^18.0.4",
+    "react-i18next": "^18.0.5",
     "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
